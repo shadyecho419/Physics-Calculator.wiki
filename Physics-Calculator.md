@@ -1,0 +1,1 @@
+The physics calculator is a windows desktop application that allows you to perform most GCSE and IGCSE physics calculations. Just provide values for the expected fields and you answer is a click away. The source code is free, feel free to play, just remember to give credit 
